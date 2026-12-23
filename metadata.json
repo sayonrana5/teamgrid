@@ -1,0 +1,6 @@
+{
+  "name": "TeamGrid",
+  "description": "One platform for managing student teams, hackathons, college projects, startups, and collaborative workspaces in one organized web app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
